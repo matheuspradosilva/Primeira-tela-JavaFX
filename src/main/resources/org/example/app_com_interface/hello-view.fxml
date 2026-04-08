@@ -10,17 +10,14 @@
     <padding>
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
-
-    <Label fx:id="welcomeText" prefHeight="38.0" prefWidth="86.0" text="Insira seu email" />
-   <TextField prefHeight="17.0" prefWidth="580.0" promptText=" E-mail">
+   <TextField fx:id="txtUsuario" prefHeight="17.0" prefWidth="580.0" promptText=" E-mail">
       <cursor>
          <Cursor fx:constant="DEFAULT" />
       </cursor>
       <effect>
          <Blend />
       </effect></TextField>
-   <Label text="Insira sua senha" />
-   <PasswordField promptText=" Insira sua senha">
+   <PasswordField fx:id="txtSenha" promptText=" Insira sua senha">
       <effect>
          <Blend mode="OVERLAY" opacity="0.22" />
       </effect>
@@ -31,7 +28,7 @@
       <cursor>
          <Cursor fx:constant="DEFAULT" />
       </cursor></PasswordField>
-    <Button onAction="#onHelloButtonClick" prefHeight="37.0" prefWidth="117.0" text="CONFIRMAR" />
+    <Button fx:id="btnLogin" onAction="#onHelloButtonClick" prefHeight="37.0" prefWidth="117.0" text="CONFIRMAR" />
    <HBox alignment="CENTER" prefHeight="33.0" prefWidth="427.0">
       <children>
          <Hyperlink text="Esqueci minha senha   " />
@@ -43,4 +40,7 @@
          <Label />
       </children>
    </VBox>
+
+          <Label fx:id="labelLogin" prefHeight="38.0" prefWidth="194.0" />
+   <Label />
 </VBox>
